@@ -1,0 +1,27 @@
+# Gizli bilgiler
+.env
+.env.*
+*.pem
+*.key
+*.sql
+
+# Arşiv, yedek, geçici ve kaynak dosyalar
+*.zip
+*.rar
+*.7z
+*.bak
+*.old
+*.tmp
+*.log
+*.psd
+
+# İşletim sistemi ve araç dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.claude/
+node_modules/
+
+# Sitede kullanılmayan tekrar kopya
+img/u/news-poland.png

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Haber · Vis Vidasan</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/sub.css">
+</head>
+<body>
+<div class="bar" aria-hidden="true"><i id="bar"></i></div>
+<a class="sr" href="#icerik">İçeriğe geç</a>
+<header class="hd" id="hd"><div class="w">
+<a class="logo" href="index.html" aria-label="Vis Vidasan ana sayfa"><img src="img/vidasanlogo.png" alt="Vis Vidasan"></a>
+<nav class="nav" aria-label="Ana menü"><a href="index.html">Ana Sayfa</a><a href="kurumsal.html">Kurumsal</a><a href="kalite.html">Kalite</a><a href="urunler.html">Ürünler</a><a class="on" href="haberler.html">Haberler</a><a href="katalog.html">Katalog</a><a href="iletisim.html">İletişim</a></nav>
+<div class="hd-r"><div class="lang" aria-label="Dil"><a class="on" href="#">TR</a><a href="#">EN</a><a href="#">DE</a></div><a class="btn btn-red" href="iletisim.html#teklif">Teklif İste</a></div>
+<button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false"><i></i><i></i></button>
+</div></header>
+<div class="mnu" id="mnu" aria-hidden="true"><nav><a style="--i:0" href="index.html"><span>Ana Sayfa</span><small>01</small></a><a style="--i:1" href="kurumsal.html"><span>Kurumsal</span><small>02</small></a><a style="--i:2" href="kalite.html"><span>Kalite</span><small>03</small></a><a style="--i:3" href="urunler.html"><span>Ürünler</span><small>04</small></a><a style="--i:4" href="haberler.html"><span>Haberler</span><small>05</small></a><a style="--i:5" href="katalog.html"><span>Katalog</span><small>06</small></a><a style="--i:6" href="iletisim.html"><span>İletişim</span><small>07</small></a></nav>
+<div class="mnu-f"><div class="lang"><a class="on" href="#">TR</a><a href="#">EN</a><a href="#">DE</a></div><a class="btn btn-red" href="iletisim.html#teklif" style="justify-content:center">Teklif İste</a></div></div>
+<main id="icerik">
+<div id="app"></div>
+</main>
+<footer class="ft"><div class="w"><div class="fcols">
+<div><a class="logo" href="index.html"><img src="img/vidasanlogo.png" alt="Vis Vidasan"></a><p>Standart ve özel ürünlerde yarım asırlık tecrübe. Esenyurt, İstanbul.</p></div>
+<div><h4>Ürünler</h4><ul><li><a href="kategori.html#metrik-vidalar">Metrik Vidalar</a></li><li><a href="kategori.html#ozel-parcalar">Özel Parçalar</a></li><li><a href="kategori.html#percin-vidalar">Perçin Vidaları</a></li><li><a href="kategori.html#sac-vidalari">Sac Vidaları</a></li><li><a href="kategori.html#sunta-vidasi">Sunta Vidaları</a></li></ul></div>
+<div><h4>Kurumsal</h4><ul><li><a href="kurumsal.html">Kurumsal</a></li><li><a href="kalite.html">Kalite</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="katalog.html">Katalog</a></li><li><a href="kariyer.html">Kariyer</a></li></ul></div>
+<div><h4>İletişim</h4><address>Selahaddin Eyyubi Mahallesi<br>1596. Sokak No:14/1<br>Esenyurt / İstanbul<br><br>0212 623 27 06<br>info@vidasan.com<br><a href="https://www.google.com/maps/search/?api=1&query=Vis+Vidasan+Esenyurt" target="_blank" rel="noopener" style="color:var(--red2)">Yol tarifi al ↗</a></address></div>
+</div></div>
+<div class="fb"><div class="w"><span>Copyright 2026 © Vis Vidasan · <a class="cg" href="https://cogros.com/" target="_blank" rel="noopener" aria-label="by cogros"><span>by</span><img src="img/cogros-white.png" alt="Cogros"></a></span><nav><a href="gizlilik.html">Gizlilik İlkesi</a></nav></div></div></footer>
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Video"><button class="x" id="mx" type="button">Kapat ✕</button><video id="mv" controls playsinline></video></div>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+(function(){function render(){var s=decodeURIComponent(location.hash.slice(1));var N=VD.news,i=N.map(function(n){return n.s}).indexOf(s);if(i<0)i=0;var n=N[i],pv=N[i+1],nx=N[i-1];
+document.title=n.t+' · Vis Vidasan';
+document.getElementById('app').innerHTML='<section class="ph"><div class="w"><div class="crumb"><a href="index.html">Ana Sayfa</a><i>/</i><a href="haberler.html">Haberler</a><i>/</i><b>'+n.tag+'</b></div><span class="mono" style="color:var(--red2);font-size:11px">'+n.tag+' · '+n.dt+'</span><h1 style="max-width:22ch;font-size:clamp(30px,4vw,56px);margin-top:12px">'+n.t+'</h1></div></section>'
++'<section class="sec" style="border-top:0"><div class="w"><article class="art"><figure class="art-img"><img src="'+n.img+'" alt=""></figure><div class="art-b">'+n.b+'</div>'
++'<nav class="pn" aria-label="Haberler">'+(pv?'<a href="haber.html#'+pv.s+'"><span class="mono">← Önceki haber</span><b>'+pv.t+'</b></a>':'<span></span>')+(nx?'<a href="haber.html#'+nx.s+'"><span class="mono">Sonraki haber →</span><b>'+nx.t+'</b></a>':'<a href="haberler.html"><span class="mono">Tümü →</span><b>Tüm haberler</b></a>')+'</nav></article></div></section>';
+VS.refresh(document);window.scrollTo(0,0)}
+addEventListener('hashchange',render);render();})();</script>
+</body>
+</html>

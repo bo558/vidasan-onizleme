@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Ürün · Vis Vidasan</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/sub.css">
+</head>
+<body>
+<div class="bar" aria-hidden="true"><i id="bar"></i></div>
+<a class="sr" href="#icerik">İçeriğe geç</a>
+<header class="hd" id="hd"><div class="w">
+<a class="logo" href="index.html" aria-label="Vis Vidasan ana sayfa"><img src="img/vidasanlogo.png" alt="Vis Vidasan"></a>
+<nav class="nav" aria-label="Ana menü"><a href="index.html">Ana Sayfa</a><a href="kurumsal.html">Kurumsal</a><a href="kalite.html">Kalite</a><a class="on" href="urunler.html">Ürünler</a><a href="haberler.html">Haberler</a><a href="katalog.html">Katalog</a><a href="iletisim.html">İletişim</a></nav>
+<div class="hd-r"><div class="lang" aria-label="Dil"><a class="on" href="#">TR</a><a href="#">EN</a><a href="#">DE</a></div><a class="btn btn-red" href="iletisim.html#teklif">Teklif İste</a></div>
+<button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false"><i></i><i></i></button>
+</div></header>
+<div class="mnu" id="mnu" aria-hidden="true"><nav><a style="--i:0" href="index.html"><span>Ana Sayfa</span><small>01</small></a><a style="--i:1" href="kurumsal.html"><span>Kurumsal</span><small>02</small></a><a style="--i:2" href="kalite.html"><span>Kalite</span><small>03</small></a><a style="--i:3" href="urunler.html"><span>Ürünler</span><small>04</small></a><a style="--i:4" href="haberler.html"><span>Haberler</span><small>05</small></a><a style="--i:5" href="katalog.html"><span>Katalog</span><small>06</small></a><a style="--i:6" href="iletisim.html"><span>İletişim</span><small>07</small></a></nav>
+<div class="mnu-f"><div class="lang"><a class="on" href="#">TR</a><a href="#">EN</a><a href="#">DE</a></div><a class="btn btn-red" href="iletisim.html#teklif" style="justify-content:center">Teklif İste</a></div></div>
+<main id="icerik">
+<div id="app"></div>
+</main>
+<footer class="ft"><div class="w"><div class="fcols">
+<div><a class="logo" href="index.html"><img src="img/vidasanlogo.png" alt="Vis Vidasan"></a><p>Standart ve özel ürünlerde yarım asırlık tecrübe. Esenyurt, İstanbul.</p></div>
+<div><h4>Ürünler</h4><ul><li><a href="kategori.html#metrik-vidalar">Metrik Vidalar</a></li><li><a href="kategori.html#ozel-parcalar">Özel Parçalar</a></li><li><a href="kategori.html#percin-vidalar">Perçin Vidaları</a></li><li><a href="kategori.html#sac-vidalari">Sac Vidaları</a></li><li><a href="kategori.html#sunta-vidasi">Sunta Vidaları</a></li></ul></div>
+<div><h4>Kurumsal</h4><ul><li><a href="kurumsal.html">Kurumsal</a></li><li><a href="kalite.html">Kalite</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="katalog.html">Katalog</a></li><li><a href="kariyer.html">Kariyer</a></li></ul></div>
+<div><h4>İletişim</h4><address>Selahaddin Eyyubi Mahallesi<br>1596. Sokak No:14/1<br>Esenyurt / İstanbul<br><br>0212 623 27 06<br>info@vidasan.com<br><a href="https://www.google.com/maps/search/?api=1&query=Vis+Vidasan+Esenyurt" target="_blank" rel="noopener" style="color:var(--red2)">Yol tarifi al ↗</a></address></div>
+</div></div>
+<div class="fb"><div class="w"><span>Copyright 2026 © Vis Vidasan · <a class="cg" href="https://cogros.com/" target="_blank" rel="noopener" aria-label="by cogros"><span>by</span><img src="img/cogros-white.png" alt="Cogros"></a></span><nav><a href="gizlilik.html">Gizlilik İlkesi</a></nav></div></div></footer>
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Video"><button class="x" id="mx" type="button">Kapat ✕</button><video id="mv" controls playsinline></video></div>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+(function(){var C={"metrik-vidalar":"Metrik Vidalar","ozel-parcalar":"Özel Parçalar","percin-vidalar":"Perçin Vidaları","sac-vidalari":"Sac Vidaları","sunta-vidasi":"Sunta Vidaları"};var arrow='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 8h13M9 3l5 5-5 5"/></svg>';
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+function card(p){return '<a class="pc" href="urun.html#'+p.s+'"><div class="im"><img loading="lazy" src="'+p.g[0]+'" alt="'+esc(p.t)+'"></div><div class="tx"><span class="cat">'+C[p.c]+'</span><h3>'+p.t+'</h3><span class="go"><span>İncele</span>'+arrow+'</span></div></a>'}
+function render(){var s=decodeURIComponent(location.hash.slice(1));var P=VD.products.filter(function(p){return p.s===s})[0];var app=document.getElementById('app');
+ if(!P){app.innerHTML='<section class="ph"><div class="w"><div class="crumb"><a href="index.html">Ana Sayfa</a><i>/</i><b>Ürün bulunamadı</b></div><h1>ÜRÜN <em>bulunamadı.</em></h1><p class="lead">Aradığınız ürün listede yok.</p><p style="margin-top:20px"><a class="btn btn-red" href="urunler.html">Tüm ürünler</a></p></div></section>';return}
+ document.title=P.t+' · Vis Vidasan';
+ var tmp=document.createElement('div');tmp.innerHTML=P.d;var dr=[],info=[],spec=[],inS=false;
+ [].slice.call(tmp.childNodes).forEach(function(n){if(n.nodeType===3){return}
+  var tg=n.tagName;if(tg==='IMG'&&!inS){dr.push(n);return}
+  if(!inS&&n.querySelector&&n.querySelector('img')&&!n.textContent.trim()){[].forEach.call(n.querySelectorAll('img'),function(i){dr.push(i)});return}
+  if(n.classList&&n.classList.contains('tw')){inS=true}
+  else if(/^H\d$/.test(tg)&&/teknik|detay/i.test(n.textContent)){inS=true}
+  (inS?spec:info).push(n)});
+ var thumbs=P.g.length>1?'<div class="thumbs">'+P.g.map(function(g,i){return '<button type="button" class="'+(i?'':'on')+'" data-i="'+i+'" aria-label="Görsel '+(i+1)+'"><img src="'+g+'" alt=""></button>'}).join('')+'</div>':'';
+ var out='<section class="pd"><div class="w"><div class="crumb"><a href="index.html">Ana Sayfa</a><i>/</i><a href="urunler.html">Ürünler</a><i>/</i><a href="kategori.html#'+P.c+'">'+C[P.c]+'</a><i>/</i><b>'+esc(P.t)+'</b></div>'
+ +'<div class="pd-top"><div class="gal"><div class="stage">'+P.g.map(function(g,i){return '<img class="'+(i?'':'on')+'" src="'+g+'" alt="'+(i?'Vidasan ambalajı':esc(P.t))+'">'}).join('')+'</div>'+thumbs+'</div>'
+ +'<div class="pinfo"><span class="cat">'+C[P.c]+'</span><h1>'+P.t+'</h1><dl>'+(P.k?'<div><dt>Standart</dt><dd>'+esc(P.k)+'</dd></div>':'')+'<div><dt>Kategori</dt><dd><a href="kategori.html#'+P.c+'" style="border-bottom:1px solid var(--red)">'+C[P.c]+'</a></dd></div></dl>'
+ +'<div class="bt"><a class="btn btn-red" href="iletisim.html#teklif">Teklif İste '+'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 8h13M9 3l5 5-5 5"/></svg>'+'</a><a class="btn btn-line" href="katalog.html">Kataloğu Gör</a></div></div></div></div></section>';
+ if(P.d.length>5){out+='<section class="spec-sec"><div class="w"><div class="eyebrow">Teknik bilgiler</div>'+((dr.length||info.length)?'<div class="pdesc"><div class="dr" id="dr"></div><div class="di" id="di"></div></div>':'')+(spec.length?'<div class="pspec" id="ps"></div>':'')+'</div></section>'}
+ else{out+='<section class="spec-sec"><div class="w"><div class="eyebrow">Teknik bilgiler</div><p style="margin:16px 0 0;font-size:16px;color:#2c2a27;max-width:60ch">Bu ürün için web sitesinde ayrıca bir teknik tablo yayınlanmamıştır. Ölçü ve uygulama bilgisi için bizimle iletişime geçebilirsiniz.</p></div></section>'}
+ var R=VD.products.filter(function(p){return p.c===P.c&&p.s!==P.s});var i0=VD.products.filter(function(p){return p.c===P.c}).indexOf(P);R=R.slice(i0).concat(R.slice(0,i0)).slice(0,4);
+ if(R.length)out+='<section class="rel"><div class="w"><div class="sh"><div><div class="eyebrow">İlgili ürünler</div><h2 class="big" style="margin-top:14px">AYNI <em>ailede.</em></h2></div><a class="btn btn-line" href="kategori.html#'+P.c+'">Tüm '+C[P.c]+'</a></div><div class="pg'+(R.length<4?' few':'')+'">'+R.map(card).join('')+'</div></div></section>';
+ app.innerHTML=out;
+ var a=document.getElementById('dr');if(a)dr.forEach(function(n){a.appendChild(n)});var b=document.getElementById('di');if(b)info.forEach(function(n){b.appendChild(n)});var c=document.getElementById('ps');if(c)spec.forEach(function(n){c.appendChild(n)});
+ [].forEach.call(document.querySelectorAll('.thumbs button'),function(bt){bt.addEventListener('click',function(){var i=+bt.dataset.i;[].forEach.call(document.querySelectorAll('.stage img'),function(m,j){m.classList.toggle('on',j===i)});[].forEach.call(document.querySelectorAll('.thumbs button'),function(x){x.classList.toggle('on',x===bt)})})});
+ VS.refresh(document);window.scrollTo(0,0)}
+addEventListener('hashchange',render);render();})();</script>
+</body>
+</html>
