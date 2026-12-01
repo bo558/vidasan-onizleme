@@ -142,7 +142,7 @@ section{position:relative}
 .row{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,.8fr) 44px;align-items:center;gap:16px;padding:clamp(10px,1.1vw,15px) 0;border-bottom:1px solid var(--line);transition:padding .5s var(--ease)}
 .row::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
 .row .ix{font:500 11px/1 var(--m);color:var(--mut);letter-spacing:.12em}
-.row .nm{font:800 clamp(24px,2.9vw,42px)/1 var(--d);letter-spacing:0;transition:transform .6s var(--ease),color .4s;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.row .nm{font:800 clamp(24px,2.9vw,42px)/1 var(--d);letter-spacing:0;transition:transform .6s var(--ease),color .4s;white-space:nowrap;overflow:hidden;text-overflow:clip;padding:.16em 0 .08em;margin:-.16em 0 -.08em}
 .row .ds{font:400 11px/1.6 var(--m);color:var(--mut);letter-spacing:.06em;text-transform:uppercase;transition:color .4s}
 .row .ar{justify-self:end;width:40px;height:40px;border:1px solid var(--line);display:grid;place-items:center;transition:background .4s,border-color .4s,transform .6s var(--ease)}
 .row .ar svg{width:15px;height:15px}
@@ -321,6 +321,8 @@ section{position:relative}
  .cta dl div{grid-template-columns:84px 1fr}
  .fb .w{flex-direction:column;align-items:flex-start}
 }
+/* 8 menü bağlantısı kısa ekrana sığsın */
+@media (max-height:760px){.mnu nav a{font-size:clamp(28px,5.4vh,42px)}.mnu-f{margin-top:18px;gap:12px}}
 </style>
 
 </head>
@@ -336,6 +338,7 @@ section{position:relative}
       <a href="kurumsal.html">Kurumsal</a>
       <a href="kalite.html">Kalite</a>
       <a href="urunler.html">Ürünler</a>
+      <a href="vissun.html">VİSSUN</a>
       <a href="haberler.html">Haberler</a>
       <a href="katalog.html">Katalog</a>
       <a href="iletisim.html#teklif">İletişim</a>
@@ -354,9 +357,10 @@ section{position:relative}
     <a style="--i:1" href="kurumsal.html"><span>Kurumsal</span><small>02</small></a>
     <a style="--i:2" href="kalite.html"><span>Kalite</span><small>03</small></a>
     <a style="--i:3" href="urunler.html"><span>Ürünler</span><small>04</small></a>
-    <a style="--i:4" href="haberler.html"><span>Haberler</span><small>05</small></a>
-    <a style="--i:5" href="katalog.html"><span>Katalog</span><small>06</small></a>
-    <a style="--i:6" href="iletisim.html#teklif"><span>İletişim</span><small>07</small></a>
+    <a style="--i:4" href="vissun.html"><span>VİSSUN</span><small>05</small></a>
+    <a style="--i:5" href="haberler.html"><span>Haberler</span><small>06</small></a>
+    <a style="--i:6" href="katalog.html"><span>Katalog</span><small>07</small></a>
+    <a style="--i:7" href="iletisim.html#teklif"><span>İletişim</span><small>08</small></a>
   </nav>
   <div class="mnu-f">
     <div class="lang"><a class="on" href="#top">TR</a><a href="#" data-soon>EN</a><a href="#" data-soon>DE</a></div>
@@ -373,11 +377,11 @@ section{position:relative}
     <div class="hero-t">
       <div class="eyebrow rv">1968'den beri · Esenyurt, İstanbul</div>
       <h1 class="hl" id="h1">
-        <span class="ln"><span style="--i:1">STANDART VE ÖZEL</span></span>
+        <span class="ln"><span style="--i:1">ÖZEL VE STANDART</span></span>
         <span class="ln"><span style="--i:2">VİDA ÜRETİMİNDE</span></span>
         <span class="ln"><span style="--i:3">YARIM ASIRLIK <em>tecrübe.</em></span></span>
       </h1>
-      <p class="lead rv" style="--i:4">Sunta, sac, metrik, perçin ve özel vidalar. ISO 9001 ve IATF 16949 belgeli üretim, sanayinin ihtiyacına göre.</p>
+      <p class="lead rv" style="--i:4">Özel vidalar, metrik vidalar, sac vidaları, perçinler ve sunta vidaları. ISO 9001 ve IATF 16949 belgeli üretim, sanayinin ihtiyacına göre.</p>
       <div class="hero-cta rv" style="--i:5">
         <a class="btn btn-red" href="#iletisim">Teklif İste <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
         <a class="btn btn-line" href="urunler.html">Ürünleri Keşfet</a>
@@ -386,8 +390,8 @@ section{position:relative}
     <div class="strip rv" style="--i:6">
       <div><span class="mono">Çap · Boy</span><b>Ø 2–10 mm · 4–220 mm</b></div>
       <div><span class="mono">Aylık kapasite</span><b>150 ton</b></div>
-      <div><span class="mono">Belgeler</span><b>ISO 9001 · IATF 16949</b></div>
-      <div><span class="mono">Ürün aileleri</span><b>Sunta · Sac · Metrik · Perçin</b></div>
+      <div><span class="mono">Belgeler</span><b>ISO&nbsp;9001&nbsp;· IATF&nbsp;16949<br>ISO&nbsp;14001&nbsp;· ISO&nbsp;45001</b></div>
+      <div><span class="mono">Ürün aileleri</span><b>Özel&nbsp;Üretim&nbsp;· Metrik&nbsp;· Sac&nbsp;· Perçin&nbsp;· Sunta</b></div>
     </div>
   </div>
   <div class="cue">KAYDIR</div>
@@ -398,7 +402,7 @@ section{position:relative}
   <div class="w grid">
     <div class="eyebrow rv">Vidasan</div>
     <div>
-      <p class="stm" id="stm">Yarım asırdır sunta, sac, metrik, perçin ve özel vidalar üretiyoruz. Elektrikten otomotive, mobilyadan beyaz eşyaya; sanayinin her kolunda parçaları bir arada tutan o küçük ayrıntıyı hassasiyetle çıkarıyoruz.</p>
+      <p class="stm" id="stm">Yarım asırdır özel vidalar, metrik vidalar, sac vidaları, perçinler ve sunta vidaları üretiyoruz. Elektrikten otomotive, mobilyadan beyaz eşyaya; sanayinin her kolunda parçaları bir arada tutan o küçük ayrıntıyı hassasiyetle çıkarıyoruz.</p>
       <div class="more rv">
         <a class="tlink" href="kurumsal.html">Kurumsal <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
         <a class="tlink" href="kalite.html">Kalite ve belgeler <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
@@ -416,16 +420,16 @@ section{position:relative}
         <h2 class="big"><span class="ln"><span>BEŞ ÜRÜN AİLESİ, <em>tek</em> ÇATI.</span></span></h2>
       </div>
       <div class="tr rv">
-        <p class="lead">Standart ve özel üretim bağlantı elemanları. Bir ürün grubunun üzerine gelin, ürünü görün.</p>
+        <p class="lead">Özel Üretim - Metrik, Sac ve Sunta Vidaları</p>
         <div class="bt"><a class="btn btn-line" href="urunler.html">Tüm ürünler</a><a class="btn btn-line" href="katalog.html">Kataloğu görüntüle</a></div>
       </div>
     </div>
     <div class="list" id="plist">
-      <a class="row rv" href="kategori.html#metrik-vidalar" data-img="img/cat-metrik.png"><span class="ix">01</span><span class="nm">METRİK VİDALAR</span><span class="ds">DIN 603 · DIN 7500 · DIN 7516 · DIN 6921</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
-      <a class="row rv" href="kategori.html#ozel-parcalar" data-img="img/cat-ozel.png"><span class="ix">02</span><span class="nm">ÖZEL PARÇALAR</span><span class="ds">Kullanım yerine göre özel üretim</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
-      <a class="row rv" href="kategori.html#percin-vidalar" data-img="img/cat-percin.png"><span class="ix">03</span><span class="nm">PERÇİN VİDALARI</span><span class="ds">DIN 660 · DIN 661 · ISO 1051</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
-      <a class="row rv" href="kategori.html#sac-vidalari" data-img="img/cat-sac.png"><span class="ix">04</span><span class="nm">SAC VİDALARI</span><span class="ds">DIN 571 trifon · flanşlı sac vidaları</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
-      <a class="row rv" href="kategori.html#sunta-vidasi" data-img="img/cat-sunta.png"><span class="ix">05</span><span class="nm">SUNTA VİDALARI</span><span class="ds">DIN 7505 ve sunta vida serisi</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
+      <a class="row rv" href="kategori.html#ozel-parcalar" data-img="img/cat-ozel.png"><span class="ix">01</span><span class="nm">ÖZEL ÜRETİM</span><span class="ds">Kullanım yerine göre üretim.</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
+      <a class="row rv" href="kategori.html#metrik-vidalar" data-img="img/cat-metrik.png"><span class="ix">02</span><span class="nm">METRİK VİDALAR</span><span class="ds">DIN 7500 ISO 14584 - DIN 7991 - DIN 6921</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
+      <a class="row rv" href="kategori.html#sac-vidalari" data-img="img/cat-sac.png"><span class="ix">03</span><span class="nm">SAC VİDALARI</span><span class="ds">DIN 7981 - DIN 968</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
+      <a class="row rv" href="kategori.html#percin-vidalar" data-img="img/cat-percin.png"><span class="ix">04</span><span class="nm">PERÇİNLER</span><span class="ds">DIN 660 ve benzeri…</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
+      <a class="row rv" href="kategori.html#sunta-vidasi" data-img="img/cat-sunta.png"><span class="ix">05</span><span class="nm">SUNTA VİDALARI</span><span class="ds">DIN 7505</span><span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13L13 3M5 3h8v8"/></svg></span></a>
     </div>
   </div>
   <div class="peek" id="peek" aria-hidden="true"><img alt="" src="img/cat-metrik.png"></div>
@@ -507,7 +511,7 @@ section{position:relative}
   <div class="w">
     <div class="eyebrow rv">Markalarımız</div>
     <div class="bgrid">
-      <a class="rv" href="kurumsal.html#markalar" style="--i:0"><img loading="lazy" src="img/brand-vissun.png" alt="Vissun Sunta Vidaları"></a>
+      <a class="rv" href="vissun.html" style="--i:0"><img loading="lazy" src="img/brand-vissun.png" alt="Vissun Sunta Vidaları"></a>
       <a class="rv" href="kurumsal.html#markalar" style="--i:1"><img loading="lazy" src="img/brand-vidasan.png" alt="Vis Vidasan"></a>
       <a class="rv" href="kurumsal.html#markalar" style="--i:2"><img loading="lazy" src="img/brand-metrx.png" alt="METR-X Vida"></a>
     </div>
@@ -553,7 +557,7 @@ section{position:relative}
   <div class="w">
     <div class="fcols">
       <div><a class="logo" href="#top"><img src="img/vidasanlogo.png" alt="Vis Vidasan"></a><p>Standart ve özel ürünlerde yarım asırlık tecrübe. Esenyurt, İstanbul.</p></div>
-      <div><h4>Ürünler</h4><ul><li><a href="kategori.html#metrik-vidalar">Metrik Vidalar</a></li><li><a href="kategori.html#ozel-parcalar">Özel Parçalar</a></li><li><a href="kategori.html#percin-vidalar">Perçin Vidaları</a></li><li><a href="kategori.html#sac-vidalari">Sac Vidaları</a></li><li><a href="kategori.html#sunta-vidasi">Sunta Vidaları</a></li></ul></div>
+      <div><h4>Ürünler</h4><ul><li><a href="kategori.html#ozel-parcalar">Özel Üretim</a></li><li><a href="kategori.html#metrik-vidalar">Metrik Vidalar</a></li><li><a href="kategori.html#sac-vidalari">Sac Vidaları</a></li><li><a href="kategori.html#percin-vidalar">Perçinler</a></li><li><a href="kategori.html#sunta-vidasi">Sunta Vidaları</a></li></ul></div>
       <div><h4>Kurumsal</h4><ul><li><a href="kurumsal.html">Kurumsal</a></li><li><a href="kalite.html">Kalite</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="katalog.html">Katalog</a></li><li><a href="kariyer.html">Kariyer</a></li></ul></div>
       <div><h4>İletişim</h4><address>Selahaddin Eyyubi Mahallesi<br>1596. Sokak No:14/1<br>Esenyurt / İstanbul<br><br>0212 623 27 06<br>info@vidasan.com<br><a href="https://www.google.com/maps/search/?api=1&query=Vis+Vidasan+Esenyurt" style="color:var(--red2)">Yol tarifi al ↗</a></address></div>
     </div>

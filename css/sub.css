@@ -303,3 +303,31 @@ body.leaving{opacity:0;transition:opacity .22s ease}
 .cv-th button{flex:0 0 84px;aspect-ratio:1100/778;padding:0;border:1px solid transparent;background:#222;opacity:.55;transition:opacity .3s,border-color .3s}
 .cv-th button img{width:100%;height:100%;object-fit:cover}
 .cv-th button.on,.cv-th button:hover{opacity:1;border-color:var(--red)}
+
+/* VİSSUN marka sayfası */
+.vs-hero{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,5vw,80px);align-items:center}
+.vs-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.vs-logo{background:#fff;display:grid;place-items:center;padding:clamp(18px,2.6vw,36px);position:relative}
+.vs-logo::before{content:"";position:absolute;left:0;top:0;width:34px;height:3px;background:var(--red)}
+.vs-logo img{width:100%;max-width:420px;height:auto}
+.vs-prod{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,4.5vw,72px);align-items:center}
+.vs-ph{margin:0;background:#fff;aspect-ratio:600/488}
+.vs-ph img{width:100%;height:100%;object-fit:contain}
+.vs-tech{display:grid;grid-template-columns:5fr 7fr;gap:clamp(20px,3.4vw,48px);align-items:start}
+.vs-tech figure{margin:0;min-width:0}
+.vs-tech img{width:100%;height:auto;background:#fff}
+.vs-tech figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:10px;color:#55524d;font-size:11px}
+.vs-tech figcaption a{border-bottom:1px solid var(--red)}
+.vs-scroll{overflow-x:auto;background:#fff;border:1px solid rgba(0,0,0,.2);-webkit-overflow-scrolling:touch}
+@media (max-width:860px){
+ .vs-hero,.vs-prod,.vs-tech{grid-template-columns:1fr}
+ .vs-logo img{max-width:320px}
+ .vs-scroll img{width:720px;max-width:none}
+}
+.vs-gal{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.6vw,36px);align-items:center}
+.vs-gal figure{margin:0}
+.vs-main{background:#d9dbe6}
+.vs-main img{width:100%;height:auto}
+.vs-rounds{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,28px)}
+.vs-rounds img{width:100%;height:auto;aspect-ratio:1;border-radius:50%}
+@media (max-width:860px){.vs-gal{grid-template-columns:1fr}}
